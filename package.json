@@ -12,6 +12,7 @@
     "@supabase/ssr": "^0.12.7",
     "@supabase/supabase-js": "^2.119.0",
     "@tailwindcss/postcss": "^4.3.4",
+    "libsodium-wrappers-sumo": "^0.8.4",
     "next": "16.4.5",
     "postcss": "^8.5.32",
     "react": "19.3.0",
